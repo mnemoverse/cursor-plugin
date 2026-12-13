@@ -1,6 +1,6 @@
 # Mnemoverse Memory for Cursor
 
-Persistent memory for AI agents, shared across tools. One account gives Cursor the same long-term memory it has in Claude Code, VS Code, and any other MCP client: write a memory in one tool, recall it in another.
+Long-term memory for Cursor that ChatGPT, Claude and Codex can use too. Sign in to one Mnemoverse account in each app, and what you save in one can be found from the others.
 
 ## What the plugin bundles
 
