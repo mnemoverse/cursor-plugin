@@ -1,6 +1,6 @@
 # Mnemoverse Memory for Cursor
 
-Long-term memory for Cursor that ChatGPT, Claude and Codex can use too. Sign in to one Mnemoverse account in each app, and what you save in one can be found from the others.
+Long-term memory for Grok Build (formerly Cursor) that ChatGPT, Claude and Codex can use too. Sign in to one Mnemoverse account in each app, and what you save in one can be found from the others.
 
 ## What the plugin bundles
 
